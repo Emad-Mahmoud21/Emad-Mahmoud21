@@ -24,8 +24,8 @@ Always learning, always improving, always building.
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🏥 [**CareScreen AI**](https://github.com/Emad-Mahmoud21/CareScreen-AI) — *Graduation project (AI)* | Hospital decision-support app: vital-signs risk screening with SHAP + breast-cancer detection from mammograms with Grad-CAM | PyTorch · EfficientNet · XGBoost · SHAP · Streamlit |
-| 📊 [**Hospital Case-Mix & Revenue**](https://github.com/Emad-Mahmoud21/Hospital-CaseMix-Revenue-PowerBI) — *Graduation project (Data)* | 2-page Power BI dashboard built from a BRD — data cleansing, star schema, 69 DAX measures, RLS | Power BI · DAX · Power Query |
+| 🏥 [**CareScreen AI**](https://github.com/Emad-Mahmoud21/CareScreen-AI) — *Instant AI Diploma capstone (AI)* | Hospital decision-support app: vital-signs risk screening with SHAP + breast-cancer detection from mammograms with Grad-CAM | PyTorch · EfficientNet · XGBoost · SHAP · Streamlit |
+| 📊 [**Hospital Case-Mix & Revenue**](https://github.com/Emad-Mahmoud21/Hospital-CaseMix-Revenue-PowerBI) — *Instant AI Diploma capstone (Data)* | 2-page Power BI dashboard built from a BRD — data cleansing, star schema, 69 DAX measures, RLS | Power BI · DAX · Power Query |
 | 🚦 [**Road Sign Detection**](https://github.com/Emad-Mahmoud21/Road-Sign-Detection-YOLOv8) | Real-time detection of 4 sign types — **mAP50 0.965** | YOLOv8 · OpenCV · Streamlit |
 | 🤖 [**BERT QA Chatbot**](https://github.com/Emad-Mahmoud21/BERT-Question-Answering-Chatbot) | Fine-tuned BERT for extractive question answering on SQuAD | Transformers · PyTorch |
 | 🧠 [**Emotion Analyzer**](https://github.com/Emad-Mahmoud21/Emotion-Sentiment-Analysis-BiLSTM) | 13-emotion text classification | Bi-LSTM · TensorFlow |
