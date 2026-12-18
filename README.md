@@ -1,7 +1,7 @@
 # Hey there, I'm **Emad Mahmoud** 👋  
 **AI Engineer · Data Scientist · Data Analyst**
 
-🎓 **Final-year Computer Science student (AI)** at MTI University — **GPA 3.91 (Excellent)**, graduating 2027  
+🎓 **Final-year Computer Science student (AI)** at MTI University — **Excellent**, graduating 2027  
 🥈 **AI Diploma (170 hrs) — Instant Software Solutions** — ranked **2nd** in the diploma  
 💼 Trained at **DEPI** (AI & Data Science), **ITIDA** (Data Analysis), **NTI Creativa** (AI for Business) and **Orange Digital Center** (AI Agent Developer)
 
